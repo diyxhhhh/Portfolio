@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diya P S | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Diya P S, BCA first-year student at Jain University Kochi.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<header class="navbar">
+  <a href="#home" class="logo">Diya<span>.</span>PS</a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav-menu" aria-label="Main navigation">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#achievements" class="nav-link">Achievements</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#certifications" class="nav-link">Certifications</a>
+    <a href="#activities" class="nav-link">Activities</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    <button class="theme-btn" id="theme-toggle" aria-label="Switch light or dark mode">🌙</button>
+  </nav>
+</header>
+
+<main>
+<!-- ========== HERO ========== -->
+<section id="home" class="hero">
+  <div class="floaters" aria-hidden="true">
+    <span style="left:8%;animation-delay:0s">{ }</span><span style="left:22%;animation-delay:3s">&lt;/&gt;</span>
+    <span style="left:40%;animation-delay:6s">print()</span><span style="left:58%;animation-delay:1.5s">;</span>
+    <span style="left:72%;animation-delay:4.5s">101</span><span style="left:88%;animation-delay:2s">#</span>
+  </div>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <p class="hello">Hello, I'm</p>
+      <h1>DIYA P S</h1>
+      <p class="typing-line"><span id="typing"></span><span class="cursor">|</span></p>
+      <p class="hero-sub">BCA 1st-Year Student · Jain University Kochi</p>
+      <p class="hero-intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+      <div class="btn-row">
+        <!-- Put your resume PDF in the same folder as index.html and name it resume.pdf -->
+        <a href="resume.pdf" download class="btn btn-primary" id="resume-btn">Download Resume</a>
+        <a href="#projects" class="btn btn-outline">View My Projects</a>
+      </div>
+      <div class="social-row">
+        <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo-wrap">
+      <!-- Replace this div with: <img src="images/profile.jpg" alt="Diya P S"> -->
+      <div class="photo" role="img" aria-label="Profile photo placeholder">DPS</div>
+      <p class="photo-note">Profile photo placeholder</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="section reveal">
+  <div class="container">
+    <h2 class="title">About me</h2>
+    <p class="subtitle">Edit each card with your own words.</p>
+    <div class="about-grid">
+      <article class="card"><h3>Education</h3><p>I am in the first year of my BCA at Jain University Kochi, building a base in programming and computing.</p></article>
+      <article class="card"><h3>Why I chose BCA</h3><p>I enjoy solving problems and wanted a course where I can learn to build things with code. [Add your own reason]</p></article>
+      <article class="card"><h3>Interest in computer science</h3><p>I am curious about how software works behind the screen and how small programs grow into useful tools.</p></article>
+      <article class="card"><h3>Programming interests</h3><p>Right now I am exploring C, Python, Java and web development. [Add what you enjoy most]</p></article>
+      <article class="card"><h3>Learning goals</h3><p>Get comfortable with data structures, build more projects, and start using Git and GitHub regularly.</p></article>
+      <article class="card"><h3>Career aspirations</h3><p>I am still exploring paths such as software development, data, or web design, and I want to keep an open mind. [Edit]</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section id="skills" class="section alt reveal">
+  <div class="container">
+    <h2 class="title">Technical skills</h2>
+    <p class="subtitle">Click a bar to change your level. Use × to remove skills you haven't learned yet, or add new ones.</p>
+    <div id="skills-grid" class="skills-grid"></div>
+  </div>
+</section>
+
+<!-- ========== ACHIEVEMENTS ========== -->
+<section id="achievements" class="section spotlight reveal">
+  <div class="container">
+    <h2 class="title big">Achievements</h2>
+    <p class="subtitle">Every entry below is a <strong>SAMPLE placeholder</strong>. Replace it with something you have genuinely done.</p>
+    <div id="ach-filters" class="filters" role="group" aria-label="Filter achievements"></div>
+    <div id="ach-grid" class="ach-grid"></div>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section id="projects" class="section reveal">
+  <div class="container">
+    <h2 class="title">Projects</h2>
+    <p class="subtitle">Ideas to build as you learn. Tap a card for more details, then link your own repositories.</p>
+    <div id="project-grid" class="project-grid"></div>
+  </div>
+</section>
+
+<!-- ========== CERTIFICATIONS ========== -->
+<section id="certifications" class="section alt reveal">
+  <div class="container">
+    <h2 class="title">Certifications</h2>
+    <p class="subtitle">Sample placeholders. Add certificates only after you earn them.</p>
+    <div id="cert-grid" class="cert-grid"></div>
+  </div>
+</section>
+
+<!-- ========== ACTIVITIES + EDUCATION ========== -->
+<section id="activities" class="section reveal">
+  <div class="container two-col">
+    <div>
+      <h2 class="title">Workshops and activities</h2>
+      <ol id="activity-timeline" class="timeline"></ol>
+    </div>
+    <div>
+      <h2 class="title">Education</h2>
+      <ol id="education-timeline" class="timeline"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section id="contact" class="section alt reveal">
+  <div class="container two-col">
+    <div>
+      <h2 class="title">Contact</h2>
+      <p class="subtitle">Say hello, ask about a project, or suggest a study group.</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">linkedin.com/in/your-profile</a></li>
+        <li>GitHub: <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></li>
+        <li>Location: Kochi, Kerala</li>
+      </ul>
+    </div>
+    <form id="contact-form" class="card form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" type="text" autocomplete="name"><small class="error" data-for="name"></small>
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email"><small class="error" data-for="email"></small>
+      <label for="subject">Subject</label>
+      <input id="subject" type="text"><small class="error" data-for="subject"></small>
+      <label for="message">Message</label>
+      <textarea id="message" rows="4"></textarea><small class="error" data-for="message"></small>
+      <button type="submit" class="btn btn-primary">Check my message</button>
+      <p id="form-status" class="form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><p>© <span id="year"></span> Diya P S · Built with HTML, CSS and JavaScript</p></footer>
+
+<button id="back-top" class="back-top" aria-label="Back to top">↑</button>
+
+<!-- Certificate / proof preview window -->
+<dialog id="preview" class="preview">
+  <h3 id="preview-title"></h3>
+  <div class="proof big-proof" role="img" aria-label="Certificate image placeholder">Certificate image placeholder</div>
+  <p id="preview-text"></p>
+  <button class="btn btn-outline" id="preview-close">Close</button>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
